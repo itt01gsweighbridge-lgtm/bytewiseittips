@@ -24,7 +24,7 @@ references:
     url: "https://support.microsoft.com/en-us/windows/protect-yourself-from-tech-support-scams-2ebf91bd-f94c-2a8a-e541-f5c800d18435"
 ---
 
-Phishing is any attempt to trick you into giving away passwords, money or personal information – or into installing malware – by pretending to be someone you trust. It arrives by email, text message (“smishing”), phone calls (“vishing”), social media and even QR codes. Scammers increasingly use AI tools to write convincing messages, so spelling mistakes are no longer a reliable giveaway. Learning to recognise the **tactics** is what protects you.
+Phishing is any attempt to trick you into giving away passwords, money or personal information – or into installing malware – by pretending to be someone you trust. It arrives by email, text message (“smishing”), phone calls (“vishing”), social media and even QR codes. Scammers increasingly use AI tools to write convincing messages, so spelling mistakes are no longer a reliable giveaway. Learning to recognise the **tactics** is what protects you. Some even clone a loved one’s voice for fake emergency calls – see our guide to [AI voice cloning scams](/articles/ai-voice-cloning-scams/).
 
 ## The six warning signs
 
@@ -81,7 +81,7 @@ Act quickly – it limits the damage.
 
 ## Report it
 
-- **UK:** forward emails to **report@phishing.gov.uk** and texts to **7726**. Report fraud to Action Fraud (or Police Scotland in Scotland).
+- **UK:** forward emails to **report@phishing.gov.uk** and texts to **7726**. Report fraud to Report Fraud, which replaced Action Fraud in England, Wales and Northern Ireland (or Police Scotland in Scotland).
 - **US:** report to the FTC at **ReportFraud.ftc.gov** and forward phishing emails to **reportphishing@apwg.org**.
 - **Canada:** the Canadian Anti-Fraud Centre. **Australia:** Scamwatch and ReportCyber.
 
