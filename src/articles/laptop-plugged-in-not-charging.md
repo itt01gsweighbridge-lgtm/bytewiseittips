@@ -55,7 +55,7 @@ Most charging faults come down to the power supply rather than the laptop. Go th
 
 ### Is your charger powerful enough?
 
-This matters most with USB-C laptops. A phone charger or a low-wattage USB-C adapter may plug in perfectly but supply too little power to charge the battery while the laptop is running. Dell notes that if the BIOS shows the adapter as **Unknown** or with the wrong wattage, you should try a manufacturer-approved charger that meets the laptop’s wattage requirement. The wattage is printed on the original charger and listed in your laptop’s specifications.
+This matters most with USB-C laptops. A phone charger or a low-wattage USB-C adapter may plug in perfectly but supply too little power to charge the battery while the laptop is running. Dell notes that if the BIOS shows the adapter as **Unknown** or with the wrong wattage, you should try a manufacturer-approved charger that meets the laptop’s wattage requirement. The wattage is printed on the original charger and listed in your laptop’s specifications. If you need a replacement, our guide to [choosing USB-C cables and chargers](/articles/usb-c-cables-chargers-buying-guide/) explains what to look for.
 
 If you are unsure of your exact model, our guide to [checking your PC specs in Windows 11](/articles/check-pc-specs-windows-11/) shows where to find it.
 
