@@ -52,7 +52,7 @@ Firmware updates are generally safe when you follow the manufacturer’s instruc
 
 ## 5. Check for malware
 
-Malware often runs at startup and slows the whole system. Open **Windows Security › Virus & threat protection** and run a **Quick scan**. If you suspect a problem, choose **Scan options › Microsoft Defender Antivirus (offline scan)**, which restarts the PC and scans before Windows fully loads – useful for threats that hide while Windows is running.
+Malware often runs at startup and slows the whole system. Open **Windows Security › Virus & threat protection** and run a **Quick scan**. If you suspect a problem, choose **Scan options › Microsoft Defender Antivirus (offline scan)**, which restarts the PC and scans before Windows fully loads – useful for threats that hide while Windows is running. For the full process, see our guide to [removing malware in Windows 11](/articles/remove-malware-windows-11-defender/).
 
 ## 6. Check your storage drive
 
