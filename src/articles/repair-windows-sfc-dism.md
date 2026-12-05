@@ -23,6 +23,8 @@ references:
 
 When Windows starts behaving strangely – settings pages that won’t open, features that crash, updates that fail, or error messages about missing DLL files – corrupted system files are a common culprit. Windows includes two free tools to fix them: **DISM** (Deployment Image Servicing and Management) and **SFC** (System File Checker). Used together, they resolve a surprising number of problems without reinstalling Windows.
 
+If only one app complains about a missing `VCRUNTIME140.dll` or `MSVCP140.dll`, the cause is usually the Visual C++ Redistributable rather than Windows itself – see our guide to [fixing VCRUNTIME140.dll and MSVCP140.dll errors](/articles/fix-vcruntime140-msvcp140-dll-missing/) first.
+
 ## What the two tools do
 
 - **SFC** scans all protected Windows system files and replaces any that are damaged or modified with a correct copy.
