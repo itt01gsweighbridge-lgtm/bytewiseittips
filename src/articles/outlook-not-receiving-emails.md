@@ -44,7 +44,7 @@ In classic Outlook, go to **File › Office Account › Update Options › Updat
 
 ## Step 4: Check for sign-in prompts
 
-If your password changed or your organisation requires you to sign in again, Outlook may be waiting quietly for credentials. Look for a sign-in window hidden behind other windows, or a yellow *Need password* message in the status bar. Sign in and allow Outlook a few minutes to catch up.
+If your password changed or your organisation requires you to sign in again, Outlook may be waiting quietly for credentials. Look for a sign-in window hidden behind other windows, or a yellow *Need password* message in the status bar. Sign in and allow Outlook a few minutes to catch up. If the prompt keeps coming back, see our guide to [stopping Outlook asking for your password](/articles/outlook-keeps-asking-for-password/).
 
 ## Step 5: Rule out add-ins and the profile
 
