@@ -47,7 +47,7 @@ This is the place to start for most questions.
 
 Under **Device specifications** you’ll see the device name, the **processor**, the amount of **installed RAM** and the **system type** – whether you’re running a 64-bit or 32-bit version of Windows. Further down, **Windows specifications** shows the **edition** (Home, Pro and so on) and the **version** of Windows.
 
-Each section has a **Copy** button, which is handy when you need to paste the details into an email or support ticket.
+Each section has a **Copy** button, which is handy when you need to paste the details into an email or support ticket. If a support team wants to see the screen itself, our guide on [how to take a screenshot in Windows 11](/articles/take-screenshot-windows-11/) shows the quickest ways.
 
 For storage, go to **Settings › System › Storage**. This shows how much space is used and free on each drive, and what kind of files are using it.
 
