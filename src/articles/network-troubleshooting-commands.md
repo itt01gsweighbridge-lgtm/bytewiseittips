@@ -121,7 +121,7 @@ netsh wlan show profiles
 netsh wlan show interfaces
 ```
 
-The second command shows the current signal strength, radio type (for example 802.11ax) and connection speed – a quick way to check Wi-Fi quality.
+The second command shows the current signal strength, radio type (for example 802.11ax) and connection speed – a quick way to check Wi-Fi quality. If you need the password for one of those saved networks, see our guide to [finding a saved Wi-Fi password in Windows 11](/articles/find-wifi-password-windows-11/).
 
 ## A simple diagnostic sequence
 
