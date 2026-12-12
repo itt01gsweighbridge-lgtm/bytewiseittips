@@ -100,4 +100,4 @@ A restart clears some temporary files. Keeping Android updated is also important
 
 ## Conclusion
 
-Most Android storage problems come down to photos, videos, messaging app media and a few large apps. Back up your photos and use **Free up space**, clean downloads and messaging media, clear caches, and remove apps you don’t use. A few minutes of tidying usually recovers several gigabytes.
+Most Android storage problems come down to photos, videos, messaging app media and a few large apps. Back up your photos and use **Free up space**, clean downloads and messaging media, clear caches, and remove apps you don’t use. A few minutes of tidying usually recovers several gigabytes. If your phone still feels sluggish once you have space again, see our guide to [speeding up a slow Android phone](/articles/android-phone-running-slow/).
