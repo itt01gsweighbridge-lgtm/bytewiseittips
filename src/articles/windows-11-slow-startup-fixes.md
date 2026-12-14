@@ -59,7 +59,7 @@ Malware often runs at startup and slows the whole system. Open **Windows Securit
 The single biggest factor in boot time is your storage.
 
 - Open **Task Manager › Performance** and select your disk. If it shows *HDD* (or the drive type is listed as a hard disk drive in **Settings › System › Storage › Advanced storage settings › Disks & volumes**), upgrading to an SSD will typically make the biggest difference of anything in this list. See [SSD vs HDD](/articles/ssd-vs-hdd/) and our [laptop SSD upgrade guide](/articles/upgrade-laptop-to-ssd/).
-- Make sure the system drive isn’t almost full. Windows needs free space for updates, temporary files and virtual memory. Aim to keep at least 10–15% free. **Settings › System › Storage** shows what’s using space, and **Storage Sense** can clear temporary files automatically.
+- Make sure the system drive isn’t almost full. Windows needs free space for updates, temporary files and virtual memory. Aim to keep at least 10–15% free. **Settings › System › Storage** shows what’s using space, and **Storage Sense** can clear temporary files automatically. Our guide to [freeing up disk space in Windows 11](/articles/free-up-disk-space-windows-11/) covers every safe option.
 
 ## 7. Repair system files
 
