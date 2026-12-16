@@ -68,7 +68,7 @@ Certified USB-C to USB-C cables must be labelled with a power rating of either *
 Cables also differ in data speed, from basic USB 2.0 (480Mbps) to 5Gbps, 10Gbps, 20Gbps, 40Gbps and 80Gbps. Certified cables faster than USB 2.0 carry a combined logo showing both speed and power, such as "40Gbps / 240W".
 
 - **For charging only,** a USB 2.0 charging cable with the right power rating is fine.
-- **For external SSDs, docks and monitors,** you need a faster cable. Microsoft's USB-C troubleshooting guide notes that USB4, Thunderbolt and display features can be limited if the cable doesn't support them, and recommends using the cable from the device or dock maker, or a certified cable.
+- **For external SSDs, docks and monitors,** you need a faster cable. Microsoft's USB-C troubleshooting guide notes that USB4, Thunderbolt and display features can be limited if the cable doesn't support them, and recommends using the cable from the device or dock maker, or a certified cable. If a screen stays blank over USB-C, see our guide to fixing a [second monitor that isn't detected](/articles/second-monitor-not-detected-windows-11/).
 
 ### Charge-only and data-only cables
 
