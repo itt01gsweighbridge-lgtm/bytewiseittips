@@ -86,4 +86,4 @@ Classic Outlook can be repaired from **Settings › Apps › Installed apps**: f
 
 ## Conclusion
 
-Start by checking Outlook on the web: if email is arriving there, the problem is local and is usually fixed by going back online, restarting, updating, or a new profile. If it isn’t arriving, look at mailbox storage, rules, junk filters and service status. Working in this order gets most people back to a working inbox quickly.
+Start by checking Outlook on the web: if email is arriving there, the problem is local and is usually fixed by going back online, restarting, updating, or a new profile. If it isn’t arriving, look at mailbox storage, rules, junk filters and service status. Working in this order gets most people back to a working inbox quickly. Once everything is flowing again, and you're planning time away, our guide to [setting up an out-of-office reply in Outlook](/articles/outlook-out-of-office-automatic-replies/) shows how to let people know you're away.
