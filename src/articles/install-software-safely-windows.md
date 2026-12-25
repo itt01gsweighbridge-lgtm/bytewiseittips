@@ -91,4 +91,4 @@ Pop-ups claiming your computer is infected and telling you to call a number or d
 
 ## Conclusion
 
-Safe installation is mostly about where you get software and paying attention during setup. Stick to the Microsoft Store, official websites and trusted package managers, read each installer screen, and treat SmartScreen and UAC prompts as genuine checkpoints rather than obstacles.
+Safe installation is mostly about where you get software and paying attention during setup. Stick to the Microsoft Store, official websites and trusted package managers, read each installer screen, and treat SmartScreen and UAC prompts as genuine checkpoints rather than obstacles. Once a new app is installed, you can make it open your files and links automatically by following our guide to [changing default apps in Windows 11](/articles/change-default-apps-windows-11/).
