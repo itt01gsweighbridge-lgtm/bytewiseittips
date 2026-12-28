@@ -25,6 +25,8 @@ When Windows starts behaving strangely – settings pages that won’t open, fea
 
 If only one app complains about a missing `VCRUNTIME140.dll` or `MSVCP140.dll`, the cause is usually the Visual C++ Redistributable rather than Windows itself – see our guide to [fixing VCRUNTIME140.dll and MSVCP140.dll errors](/articles/fix-vcruntime140-msvcp140-dll-missing/) first.
 
+If your PC keeps crashing with a blue screen, SFC and DISM are one step in a wider process – see our guide to [fixing blue screen stop code errors in Windows 11](/articles/fix-blue-screen-errors-windows-11/).
+
 ## What the two tools do
 
 - **SFC** scans all protected Windows system files and replaces any that are damaged or modified with a correct copy.
