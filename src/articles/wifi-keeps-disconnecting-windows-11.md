@@ -25,7 +25,7 @@ references:
 
 A Wi-Fi connection that keeps dropping is in some ways worse than one that doesn't work at all. Video calls freeze, downloads fail halfway through and web pages stall – then everything comes back a minute later as if nothing happened. Because the fault comes and goes, it can be hard to pin down.
 
-This guide works through the problem in a logical order, starting with checks that change nothing and finishing with the more disruptive fixes. If your PC connects to Wi-Fi but never gets internet access, see our separate guide on [Wi-Fi connected but no internet](/articles/wifi-connected-no-internet/) instead.
+This guide works through the problem in a logical order, starting with checks that change nothing and finishing with the more disruptive fixes. If your PC connects to Wi-Fi but never gets internet access, see our separate guide on [Wi-Fi connected but no internet](/articles/wifi-connected-no-internet/) instead, and if the Wi-Fi button has disappeared altogether, see [Wi-Fi option missing in Windows 11](/articles/wifi-option-missing-windows-11/).
 
 ## Step 1: Work out whether it's the PC or the network
 
